@@ -15,7 +15,7 @@ for(const [name,variant] of [["newsreader","wght"],["newsreader","wght-italic"],
  const css=await fs.readFile("node_modules/@fontsource-variable/"+name+"/"+variant+".css","utf8")
  await fs.appendFile("dist/assets/fonts.css",css.replaceAll("./files/","./"))
 }
-const brand='Tree Reverse Aging', mail='nkhanhtam2010@gmail.com', blog='Aging Reversal, Share Genius'
+const brand='G Reverse Aging', mail='nkhanhtam2010@gmail.com', blog='Aging Reversal, Share Genius'
 const paths={
  down:'M12 3v17m-7-7 7 7 7-7',
  arrow:'M4 12h16m-7-7 7 7-7 7',
@@ -61,14 +61,14 @@ for(const lang of ['en','vi']){
  ${scene}${motes}
  <div class="wrap"><div class="intro">
  <div class="eyebrow">${star}${t('Aging reversal initiative','Sáng kiến đảo ngược lão hóa')}</div>
- <h1>Tree Reverse<br><em>Aging</em></h1>
+ <h1>G Reverse<br><em>Aging</em></h1>
  <p>${t('Bringing technology, research, and investment together to explore what it would take to reverse human aging.','Kết nối công nghệ, nghiên cứu và đầu tư để tìm hiểu những điều cần thiết cho việc đảo ngược lão hóa ở người.')}</p>
  <div class="actions"><a class="btn" href="#roadmap">${t('Explore roadmap','Xem lộ trình')} ${icon('down')}</a><a class="link" href="${root}blog/">${t('Read the blog','Đọc blog')} ${icon('arrow')}</a></div>
  </div></div>
  <a class="scroll" aria-label="${t('Scroll to roadmap','Đến lộ trình')}" href="#roadmap">${star}</a>${controls}</section>
  <section id="roadmap" class="wrap center"><div class="label">${t('Organization','Tổ chức')}</div>
  <h2>${t('Our roadmap','Lộ trình của chúng tôi')}</h2>
- <p>${t('We envision three branches of Tree Reverse Aging working on the same set of problems.','Tree Reverse Aging dự kiến gồm ba đơn vị cùng giải quyết những vấn đề dưới đây.')}</p>
+ <p>${t('G stands for Genius. We envision three branches of G Reverse Aging working on the same set of problems.','G là viết tắt của Genius. G Reverse Aging dự kiến gồm ba đơn vị cùng giải quyết những vấn đề dưới đây.')}</p>
  <div class="root"><img src="/assets/tree.svg" width="38" height="42" alt="">${brand}</div>
  <div class="branches">${branches.map(([id,a,b,c,d])=>`<div class="branch">${icon(id)}<h3>${t(a,b)}</h3><p>${t(c,d)}</p></div>`).join('')}</div>
  <div class="join">${icon('down')}</div>

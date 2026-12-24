@@ -1,6 +1,6 @@
-# Tree Reverse Aging
+# G Reverse Aging
 
-A bilingual static website. Home presents a proposed organization and 14 open problems. Blog is titled *Aging Reversal, Share Genius*. Contact uses email. No posts ship with the site.
+G stands for Genius. A bilingual static website. Home presents a proposed organization and 14 open problems. Blog is titled *Aging Reversal, Share Genius*. Contact uses email. No posts ship with the site.
 
 ## Đăng bài
 
