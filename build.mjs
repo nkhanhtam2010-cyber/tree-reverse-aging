@@ -55,7 +55,9 @@ for(const lang of ['en','vi']){
  }
  const controls=`<button id="motion" type="button" hidden data-on="${t('Pause motion','Tạm dừng chuyển động')}" data-off="${t('Play motion','Bật chuyển động')}">${icon('pause')}${icon('play')}</button>`
  const scene=`<div class="land"><img src="/assets/tree.webp" fetchpriority="high" alt="${t('A luminous tree with a DNA helix for a trunk above a mountain lake','Cây ánh sáng có thân xoắn DNA bên hồ trên núi')}"></div><canvas aria-hidden="true"></canvas>`
- const problems=groups.map(([en,vn,questions],i)=>`<section class="group"><h3><span>${'ABCD'[i]}</span>${t(en,vn)}</h3>${questions.map(([id,a,b,c,d])=>`<details id="p${id}"><summary><small>P${id}</small>${t(a,b)}<span></span></summary><p>${t(c,d)}</p></details>`).join('')}</section>`).join('')
+ // Keep existing deep links stable and number only visible problems.
+ let displayNumber=0
+ const problems=groups.map(([en,vn,questions],i)=>`<section class="group"><h3><span>${'ABCD'[i]}</span>${t(en,vn)}</h3>${questions.map(([id,a,b,c,d])=>`<details id="p${id}"><summary><small>P${String(++displayNumber).padStart(2,'0')}</small>${t(a,b)}<span></span></summary><p>${t(c,d)}</p></details>`).join('')}</section>`).join('')
  const motes=[['cell','01','Cell','Tế bào'],['dna','05','DNA','DNA'],['mito','09','Mitochondrion','Ty thể']].map(([cl,id,a,b])=>`<a class="float ${cl}" href="#p${id}" aria-label="${t(a,b)} · P${id}"><span>${t(a,b)} · P${id} ↓</span></a>`).join('')
  await render('',brand,`<section class="hero">
  ${scene}${motes}
